@@ -61,10 +61,10 @@ This page shows what Bangalore eats and what it rates highly. It includes:
 
 Replace these with the numbers from your own report:
 
-- The top 5 areas hold roughly **[X]%** of all restaurants, so competition is concentrated.
+- The top 5 areas hold roughly **30%** of all restaurants, so competition is concentrated.
 - Weighted rating (4.10) sits well above the simple average (3.63), meaning restaurants with more votes tend to be rated higher.
-- **[Area name]** has high demand (votes) but relatively few restaurants, which makes it a strong candidate for a new outlet.
-- The most common cuisine is **[Mithai]**, but the highest rated cuisine (among those with 30+ restaurants) is **[Mediterranean]**.
+- **Koramangala 5th Block** has high demand (votes) but relatively few restaurants, which makes it a strong candidate for a new outlet.
+- The most common cuisine is **Mithai**, but the highest rated cuisine (among those with 30+ restaurants) is **Mediterranean**.
 
 ## Data Notes
 
