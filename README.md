@@ -38,7 +38,7 @@ This is the mission control for the Bangalore restaurant market. It shows headli
 
 ### Page 2: Location Intelligence
 
-![Page 2](/Images/Location%20Intelligene.png)
+![Page 2](/images/Location%20Intelligene.png)
 
 This page answers *"where should I compete, and where are the gaps?"* It includes:
 
@@ -49,7 +49,7 @@ This page answers *"where should I compete, and where are the gaps?"* It include
 
 ### Page 3: Cuisine & Food
 
-![Page 3](/Images/Cuisine%20&%20Food.png)
+![Page 3](/images/Cuisine%20&%20Food.png)
 
 This page shows what Bangalore eats and what it rates highly. It includes:
 
